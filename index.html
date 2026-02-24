@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebook SobMedida - Seu Produto Pronto para Lucrar</title>
+    <meta name="description"
+        content="Criamos o seu Ebook exclusivo, com design premium e conteúdo de alta qualidade, pronto para você vender.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Abstract Background -->
+    <div class="bg-abstract">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-nav">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <i data-lucide="book-open" class="text-blue"></i>
+                <span class="font-outfit fw-800">Ebook<span class="text-blue">SobMedida</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#beneficios" class="nav-link">Vantagens</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#processo" class="nav-link">Como Funciona</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </div>
+            <a href="#planos" class="btn btn-primary d-none-mobile">Fazer Orçamento <i data-lucide="arrow-right"
+                    class="icon-sm"></i></a>
+            <button class="menu-toggle d-block-mobile" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <button class="close-menu" id="close-menu-btn"><i data-lucide="x"></i></button>
+        <div class="mobile-links pt-8">
+            <a href="#beneficios" class="mobile-link">Vantagens</a>
+            <a href="#servicos" class="mobile-link">Serviços</a>
+            <a href="#processo" class="mobile-link">Como Funciona</a>
+            <a href="#faq" class="mobile-link">FAQ</a>
+            <a href="#planos" class="btn btn-primary w-full text-center mt-4">Fazer Orçamento</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero section">
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <div class="badge-pill mb-4">
+                    <span class="badge-dot"></span> Vagas Limitadas para esse mês
+                </div>
+                <h1 class="display-1 font-outfit">Seu Ebook <span class="text-gradient">Premium</span> Pronto Para
+                    Vender.</h1>
+                <p class="hero-subtitle mb-8 pt-4">Nós cuidamos da pesquisa, do texto e do design incrivelmente moderno.
+                    Tudo o que você precisa fazer é colocar para vender e ficar com 100% dos lucros.</p>
+                <div class="hero-actions">
+                    <a href="#planos" class="btn btn-primary btn-lg">Quero Criar Meu Ebook <i data-lucide="rocket"
+                            class="icon-sm"></i></a>
+                    <a href="#servicos" class="btn btn-outline btn-lg">Explorar Modelos</a>
+                </div>
+                <div class="trust-indicators mt-8">
+                    <div class="avatar-group">
+                        <img src="https://i.pravatar.cc/100?img=11" alt="User" class="avatar">
+                        <img src="https://i.pravatar.cc/100?img=12" alt="User" class="avatar">
+                        <img src="https://i.pravatar.cc/100?img=33" alt="User" class="avatar">
+                        <div class="avatar placeholder text-xs">+150</div>
+                    </div>
+                    <div class="trust-text text-sm">
+                        <span class="fw-600">Mais de 150 ebooks criados</span>
+                        <div class="stars text-blue">
+                            <i data-lucide="star" class="icon-xs fill-current"></i>
+                            <i data-lucide="star" class="icon-xs fill-current"></i>
+                            <i data-lucide="star" class="icon-xs fill-current"></i>
+                            <i data-lucide="star" class="icon-xs fill-current"></i>
+                            <i data-lucide="star" class="icon-xs fill-current"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual reveal stagger-1">
+                <div class="mockup-container float-anim">
+                    <div class="glow-effect"></div>
+                    <div class="ebook-3d">
+                        <div class="ebook-spine"></div>
+                        <div class="ebook-cover">
+                            <div class="cover-design">
+                                <div class="cover-header">O Segredo das Vendas</div>
+                                <h3 class="cover-title">ESTRATÉGIA<br>MILIONÁRIA</h3>
+                                <div class="cover-author">Por Você</div>
+                            </div>
+                        </div>
+                        <div class="ebook-pages"></div>
+                    </div>
+                    <div class="sales-notification">
+                        <div class="sales-icon bg-green text-black"><i data-lucide="dollar-sign"></i></div>
+                        <div class="sales-info">
+                            <span class="sales-title">Nova venda realizada!</span>
+                            <span class="sales-time">Agora mesmo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="beneficios" class="section bg-card">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="h2 font-outfit">Por que escolher o <span class="text-blue">Ebook SobMedida?</span></h2>
+                <p class="section-subtitle mx-auto">Desenvolvemos produtos digitais de altíssima qualidade que não só
+                    geram autoridade como multiplicam o seu faturamento.</p>
+            </div>
+
+            <div class="grid grid-3 top-gap">
+                <div class="feature-card glass-card hover-lift reveal stagger-1">
+                    <div class="icon-box bg-blue-alpha text-blue mb-6">
+                        <i data-lucide="pen-tool"></i>
+                    </div>
+                    <h3 class="h4 mb-3">Escrita Persuasiva</h3>
+                    <p class="text-muted">Textos criados por copywriters especialistas para prender a atenção do leitor
+                        e aumentar o engajamento do início ao fim.</p>
+                </div>
+
+                <div class="feature-card glass-card hover-lift reveal stagger-2">
+                    <div class="icon-box bg-blue-alpha text-blue mb-6">
+                        <i data-lucide="layout-template"></i>
+                    </div>
+                    <h3 class="h4 mb-3">Design de Elite</h3>
+                    <p class="text-muted">Esqueça ebooks amadores. Usamos tipografia rica, paletas de cores harmônicas e
+                        diagramação de nível editorial.</p>
+                </div>
+
+                <div class="feature-card glass-card hover-lift reveal stagger-3">
+                    <div class="icon-box bg-blue-alpha text-blue mb-6">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3 class="h4 mb-3">100% Direito Autoral</h3>
+                    <p class="text-muted">A obra é sua. Entregamos a cessão completa dos direitos. Venda na Hotmart,
+                        Kiwify ou qualquer outra plataforma.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Showcase -->
+    <section id="servicos" class="section">
+        <div class="container">
+            <div class="grid grid-2 align-center gap-12">
+                <div class="showcase-visual reveal relative">
+                    <div class="glow-effect-sm"></div>
+                    <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Design Premium" class="rounded-xl shadow-lg border-subtle relative z-1 img-cover h-400">
+                    <div
+                        class="glass-float-card glass-card absolute bottom-n4 right-n4 p-4 rounded-lg reveal stagger-2 z-2">
+                        <div class="flex items-center gap-3">
+                            <i data-lucide="check-circle-2" class="text-blue icon-md"></i>
+                            <div>
+                                <div class="fw-600">Alta Conversão</div>
+                                <div class="text-xs text-muted">Design focado em UX</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="showcase-content reveal stagger-1">
+                    <h2 class="h2 font-outfit mb-4">Um livro desenhado para o <span class="text-gradient">sucesso</span>
+                    </h2>
+                    <p class="mb-6 text-muted">A primeira impressão é a que fica. Se o visual do seu ebook for atrativo,
+                        o valor percebido pelo cliente triplica, permitindo que você cobre muito mais pelo seu
+                        conhecimento.</p>
+
+                    <ul class="check-list mt-8">
+                        <li><i data-lucide="check" class="text-blue"></i> Capa 3D em Alta Resolução</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Diagramação e Layout Exclusivos</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Índice e Capítulos Organizados</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Arquivos Entregues em PDF Pronto</li>
+                    </ul>
+
+                    <a href="#planos" class="btn btn-outline mt-8">Ver Preços</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Workflow -->
+    <section id="processo" class="section bg-card">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="h2 font-outfit">Do zero ao <span class="text-blue">Lucro</span> em 4 Passos</h2>
+                <p class="section-subtitle mx-auto">Nosso processo é extremamente simples para poupar o seu tempo e
+                    maximizar seus resultados.</p>
+            </div>
+
+            <div class="process-steps top-gap">
+                <!-- Step 1 -->
+                <div class="step-item reveal stagger-1">
+                    <div class="step-number font-outfit">01</div>
+                    <div class="step-card glass-card">
+                        <h3 class="h5 mb-2">Briefing e Ideia</h3>
+                        <p class="text-sm text-muted">Você nos conta qual é o nicho, o tema e o objetivo do seu Ebook.
+                            Analisamos o mercado juntos.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="step-item reveal stagger-2">
+                    <div class="step-number font-outfit">02</div>
+                    <div class="step-card glass-card">
+                        <h3 class="h5 mb-2">Pesquisa e Escrita</h3>
+                        <p class="text-sm text-muted">Nossa equipe cria o conteúdo desde o sumário até a conclusão,
+                            usando técnicas de retenção e copy.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="step-item reveal stagger-3">
+                    <div class="step-number font-outfit">03</div>
+                    <div class="step-card glass-card border-glow">
+                        <h3 class="h5 mb-2">Design e Diagramação</h3>
+                        <p class="text-sm text-muted">A mágica visual acontece. Aplicamos a identidade visual,
+                            ilustrações, grids modernos e tipografia.</p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="step-item reveal stagger-4">
+                    <div class="step-number font-outfit">04</div>
+                    <div class="step-card glass-card bg-blue-gradient text-white">
+                        <h3 class="h5 mb-2 text-white">Entrega e Lançamento</h3>
+                        <p class="text-sm text-white-80">Você recebe o PDF e a capa 3D prontos para subir na plataforma
+                            de vendas e começar a lucrar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="planos" class="section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="h2 font-outfit">Escolha o seu <span class="text-gradient">Plano</span></h2>
+                <p class="section-subtitle mx-auto">Invista no visual do seu produto uma única vez e venda para sempre.
+                </p>
+            </div>
+
+            <div class="grid grid-2 top-gap max-w-4xl mx-auto align-center">
+                <!-- Basic Plan -->
+                <div class="pricing-card glass-card hover-lift reveal stagger-1">
+                    <div class="plan-header border-b border-subtle pb-6 mb-6">
+                        <h3 class="h3 font-outfit mb-2">Plano Básico</h3>
+                        <p class="text-sm text-muted mb-4">Ideal para e-books diretos ao ponto</p>
+                        <div class="price font-outfit">
+                            <span class="currency text-muted text-lg fw-600">R$</span>
+                            <span class="amount display-2 fw-900 text-gradient">40</span>
+                            <span class="cents text-lg fw-600">,00</span>
+                        </div>
+                    </div>
+                    <ul class="check-list mb-8">
+                        <li><i data-lucide="check" class="text-blue"></i> Até 60 páginas</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Design moderno</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Capa personalizada</li>
+                        <li><i data-lucide="check" class="text-blue"></i> 1 revisão inclusa</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Entrega em PDF</li>
+                    </ul>
+                    <a href="https://pay.cakto.com.br/waxczkx_431326" target="_blank"
+                        class="btn btn-outline w-full text-center mt-auto">Escolher Básico</a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="pricing-card glass-card border-glow hover-lift reveal stagger-2 relative overflow-hidden">
+                    <div
+                        class="popular-badge absolute bg-primary text-white text-xs fw-600 px-3 py-1 rounded-full shadow-glow z-2">
+                        Mais Recomendado
+                    </div>
+                    <div class="glow-effect-sm"></div>
+                    <div class="plan-header border-b border-subtle pb-6 mb-6 relative z-1">
+                        <h3 class="h3 font-outfit mb-2 text-white">Plano Pro</h3>
+                        <p class="text-sm text-muted mb-4">Para quem deseja conversão máxima</p>
+                        <div class="price font-outfit">
+                            <span class="currency text-muted text-lg fw-600">R$</span>
+                            <span class="amount display-2 fw-900 text-gradient">90</span>
+                            <span class="cents text-lg fw-600">,00</span>
+                        </div>
+                    </div>
+                    <ul class="check-list mb-8 relative z-1">
+                        <li><i data-lucide="check" class="text-blue"></i> Até 60 páginas</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Design moderno</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Capa personalizada</li>
+                        <li><i data-lucide="check" class="text-blue"></i> 1 revisão inclusa</li>
+                        <li><i data-lucide="check" class="text-blue"></i> Entrega em PDF</li>
+                        <li class="fw-600 text-white"><i data-lucide="star" class="text-blue fill-current"></i> Página
+                            de Conversão Inclusa</li>
+                    </ul>
+                    <a href="https://pay.cakto.com.br/f2nypyh" target="_blank"
+                        class="btn btn-primary w-full text-center mt-auto relative z-1">Escolher Pro <i
+                            data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section bg-card">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="h2 font-outfit">Perguntas <span class="text-blue">Frequentes</span></h2>
+                <p class="section-subtitle mx-auto">Tire todas as suas dúvidas sobre a criação do seu Ebook SobMedida.
+                </p>
+            </div>
+
+            <div class="faq-container max-w-3xl mx-auto top-gap">
+                <div class="faq-item reveal stagger-1">
+                    <button class="faq-btn">
+                        <span class="fw-600">Em quanto tempo o meu Ebook fica pronto?</span>
+                        <i data-lucide="chevron-down" class="faq-icon text-blue"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-muted text-sm pt-4 pb-6">O prazo de entrega costuma variar entre 7 a 15 dias
+                            úteis, dependendo do plano escolhido e da complexidade do tema, englobando desde a pesquisa
+                            e escrita até o design final e as revisões.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal stagger-2">
+                    <button class="faq-btn">
+                        <span class="fw-600">Eu preciso ter o texto pronto?</span>
+                        <i data-lucide="chevron-down" class="faq-icon text-blue"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-muted text-sm pt-4 pb-6">Não! Nossa equipe conta com copywriters que vão
+                            pesquisar e escrever todo o conteúdo com base na ideia, nicho e objetivos que você nos
+                            passar no briefing inicial.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal stagger-3">
+                    <button class="faq-btn">
+                        <span class="fw-600">Quais formatos de arquivo eu vou receber?</span>
+                        <i data-lucide="chevron-down" class="faq-icon text-blue"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-muted text-sm pt-4 pb-6">Você receberá o Ebook diagramado em PDF de alta
+                            qualidade, pronto para ser vendido em plataformas como Hotmart, Kiwify, Eduzz, além das
+                            imagens de Mockup 3D da capa para usar em seus anúncios.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal stagger-4">
+                    <button class="faq-btn">
+                        <span class="fw-600">Terei plenos direitos sobre a obra?</span>
+                        <i data-lucide="chevron-down" class="faq-icon text-blue"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p class="text-muted text-sm pt-4 pb-6">Com certeza. Todos os direitos autorais e patrimoniais
+                            do Ebook são transferidos 100% para você. Você será o autor oficial da obra e poderá
+                            vendê-la, alterá-la ou distribuí-la como achar melhor sem nos pagar royalties.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer border-t border-subtle pt-12 pb-6 mt-12 bg-dark">
+        <div class="container">
+            <div class="grid grid-3 gap-8 mb-12 border-b border-subtle pb-12">
+                <div class="footer-col">
+                    <a href="#" class="logo mb-4 d-inline-block">
+                        <i data-lucide="book-open" class="text-blue"></i>
+                        <span class="font-outfit fw-800 text-lg">Ebook<span class="text-blue">SobMedida</span></span>
+                    </a>
+                    <p class="text-muted text-sm mb-6 max-w-sm">Elevando o padrão do mercado de infoprodutos com design
+                        e textos premium.</p>
+                    <div class="social-links flex gap-4">
+                        <a href="#" class="social-icon"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-icon"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="social-icon"><i data-lucide="twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col pl-md-8">
+                    <h4 class="text-white mb-4 fw-600">Navegação</h4>
+                    <ul class="footer-links">
+                        <li><a href="#beneficios">Vantagens</a></li>
+                        <li><a href="#servicos">O que fazemos</a></li>
+                        <li><a href="#processo">Nossa Metodologia</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="text-white mb-4 fw-600">Contato</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contato@ebooksobmedida.com" class="flex items-center gap-2"><i
+                                    data-lucide="mail" class="icon-sm text-blue"></i> contato@ebooksobmedida.com</a>
+                        </li>
+                        <li><a href="#" class="flex items-center gap-2"><i data-lucide="message-circle"
+                                    class="icon-sm text-blue"></i> (11) 90000-0000</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom flex items-center justify-between flex-wrap gap-4 text-xs text-muted">
+                <p>&copy; 2026 Ebook SobMedida. Todos os direitos reservados.</p>
+                <div class="legal-links flex gap-4">
+                    <a href="#">Termos de Serviço</a>
+                    <a href="#">Política de Privacidade</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
