@@ -860,6 +860,14 @@ a {
   padding: 1.5rem;
   border-radius: 1rem;
   height: 100%;
+  transition: var(--transition);
+}
+
+.step-card:hover,
+.step-card:active {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-glow);
+  border-color: rgba(59, 130, 246, 0.4);
 }
 
 .border-glow {
